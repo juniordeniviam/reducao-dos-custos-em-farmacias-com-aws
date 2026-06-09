@@ -1,6 +1,3 @@
-# -reducao-dos-custos-em-farmacias-com-aws
-plataforma virtual para uma farmácia fictícia, utilizando a infraestrutura da AWS.
-
 # RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
 
 Data: [data de início do projeto=] 09 de junho de 2026. <br>
